@@ -1,0 +1,16 @@
+# Налаштування Streamlit за замовчуванням.
+[server]
+headless = true
+port = 8501
+
+[browser]
+gatherUsageStats = false
+
+# Темна тема інтерфейсу.
+[theme]
+base = "dark"
+primaryColor = "#7C9CFF"
+backgroundColor = "#0B0E14"
+secondaryBackgroundColor = "#151B26"
+textColor = "#E4E8F1"
+font = "sans serif"
